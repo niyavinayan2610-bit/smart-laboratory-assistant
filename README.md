@@ -44,11 +44,6 @@ A student-friendly laboratory support tool developed to assist with:
 
 \- Niya Vinayan
 
-\- Fathima T A
-
-\- Jyothika K
-
-\- Hafnitha Nesrin
 
 
 
